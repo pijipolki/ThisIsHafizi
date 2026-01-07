@@ -1,0 +1,207 @@
+<html>
+    <head>
+        <title>favourite_music</title>
+    </head>
+
+     <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="abouthafizi.css">
+
+
+    <body>
+
+        <header class="top-section">
+            <h1 class="page-title">Favourite Music</h1>
+
+            <nav class="menu">
+                <a href="index.html" accesskey="0">Home <font size="1">(alt0)</font></a>
+                <a href="abouthafizi.html" accesskey="1">About Me <font size="1">(alt1)</font></a>
+                <a href="favourite_music.html" accesskey="2">Favourite Music <font size="1">(alt2)</font></a>
+                <a href="favourite _movie.html" accesskey="3">Favourite Movie <font size="1">(alt3)</font></a>
+                <a href="galleryhafizi.html" accesskey="4">Gallery <font size="1">(alt4)</font></a>
+                <a href="hobbyhafizi.html" accesskey="5">Hobby <font size="1">(alt5)</font></a>
+                
+            </nav> 
+
+            
+        </header>
+
+          <style>
+        body {
+           background-image: url(gambar_assignment/green-natural-background-with-wooden-surface-free-image.webp);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+        }
+
+        .page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    text-align: left;         /* forces left alignment */
+    width: 50%;               /* optional: controls title width */
+    margin: 40px auto 20px;   /* adds spacing but keeps it left */
+    margin-left: 40px;        /* push title visually to the left side */
+    letter-spacing: 1.5px;
+    position: relative;
+    color: white;
+}
+
+/* optional aesthetic underline accent */
+.page-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100px;
+    height: 3px;
+    background-color: #f6f40a;   /* soft yellow highlight */
+    border-radius: 2px;
+}
+
+     /* ================= GENRE TITLE ================= */
+   .genre-title {
+    background: #f6f40a;
+    color: #1f2933;
+    padding: 6px 18px;
+    border-radius: 12px;
+}
+    .music-container {
+        width: 85%;
+        margin: auto;
+    }
+
+    /* ================= ARTIST CARD ================= */
+    .artist-card {
+        background:#fbfcfb;
+        border-radius: 14px;
+        padding: 20px;
+        display: flex;
+        gap: 25px;
+        margin-bottom: 30px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    }
+
+    .artist-card img {
+        width: 200px;
+        height: 200px;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+
+    .artist-card h2 {
+        margin-top: 0;
+    }
+
+    /* ================= SONG LIST ================= */
+    .songs-container ul {
+        padding-left: 0;
+        margin: 10px 0 0 0;
+    }
+
+    .songs-container li {
+        list-style: none;
+        padding: 10px 14px;
+        margin-bottom: 8px;
+        border-radius: 8px;
+        transition: 0.3s ease;
+    }
+
+    
+    .songs-container li:hover {
+        background: #e8f0fe;
+        transform: translateX(8px);
+    }
+
+    .songs-container a {
+        text-decoration: none;
+        color: #1a73e8;
+        font-size: 16px;
+        display: block;
+    }
+
+    .songs-container li:hover a {
+        color: #0b57d0;
+        font-weight: bold;
+    }
+
+    /* ================= DIVIDER ================= */
+    .divider {
+    height: 3px;
+    width: 90%;
+    margin: 0 auto 30px auto;
+    background: #c7d2fe;
+    border-radius: 3px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="music-container">
+
+    <!-- ================= K-POP ================= -->
+    <h2 class="genre-title">K-POP</h2>
+
+    <div class="artist-card">
+        <img src="gambar_assignment/bts.jpg" alt="BTS">
+        <div>
+            <h2>BTS</h2>
+            <div class="songs-container">
+                <ul>
+                    <li><a href="https://www.youtube.com/watch?v=gdZLi9oWNZg" target="_blank">Dynamite</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=WMweEpGlu_U" target="_blank">Butter</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=7C2z4GqqS5E" target="_blank">Fake Love</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+ 
+
+    <div class="divider"></div>
+
+    <!-- ================= POP ================= -->
+    <h2 class="genre-title">POP</h2>
+
+    <div class="artist-card">
+        <img src="gambar_assignment/ed sheeran.jpg" alt="Ed Sheeran">
+        <div>
+            <h2>Ed Sheeran</h2>
+            <div class="songs-container">
+                <ul>
+                    <li><a href="https://www.youtube.com/watch?v=JGwWNGJdvx8" target="_blank">Shape of You</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=2Vv-BfVoq4g" target="_blank">Perfect</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=lp-EO5I60KA" target="_blank">Photograph</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- ================= ROCK ================= -->
+    <h2 class="genre-title">ROCK</h2>
+
+    <div class="artist-card">
+        <img src="gambar_assignment/queen.jpg" alt="Queen">
+        <div>
+            <h2>Queen</h2>
+            <div class="songs-container">
+                <ul>
+                    <li><a href="https://www.youtube.com/watch?v=fJ9rUzIMcZQ" target="_blank">Bohemian Rhapsody</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=zO6D_BAuYCI" target="_blank">Don't Stop Me Now</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=kijpcUv-b8M" target="_blank">We Will Rock You</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
